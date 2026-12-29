@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>浮岛便利店 · 起始工程</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header><h1>浮岛便利店</h1><span>起始工程</span></header>
+    <section class="sky" aria-label="商品展示">
+      <canvas id="stage" aria-label="桌上从左至右是草莓牛奶、菠萝包、蜜桃汽水和饭团"></canvas>
+      <p id="error" hidden>当前无法显示 3D 柜台。请在支持 WebGL 2 的浏览器中打开，并保留 vendor 目录。</p>
+    </section>
+    <nav id="shelf" aria-label="选择商品"></nav>
+    <p class="detail" id="detail" aria-live="polite"></p>
+    <footer>点货品查看示例数据。下一步，试着让店长按顾客的清单配货。</footer>
+  </main>
+  <script src="vendor/playcanvas.min.js"></script>
+  <script src="counter.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

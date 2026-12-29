@@ -1,0 +1,568 @@
+[
+  {
+    "title": "街角小店",
+    "days": [
+      {
+        "day": 1,
+        "card": "detect",
+        "guests": 7,
+        "stock": [
+          1,
+          1,
+          1,
+          2
+        ],
+        "cash": 339,
+        "rep": 80,
+        "revenue": 144,
+        "cost": 72,
+        "fees": 65,
+        "loss": 17,
+        "profit": -10,
+        "assetsBefore": 378,
+        "assetsAfter": 368,
+        "lit": false
+      },
+      {
+        "day": 2,
+        "card": "welcome",
+        "guests": 8,
+        "stock": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cash": 388,
+        "rep": 89,
+        "revenue": 245,
+        "cost": 126,
+        "fees": 99,
+        "loss": 0,
+        "profit": 20,
+        "assetsBefore": 368,
+        "assetsAfter": 388,
+        "lit": true
+      },
+      {
+        "day": 3,
+        "card": "chain",
+        "guests": 8,
+        "stock": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cash": 393,
+        "rep": 89,
+        "revenue": 227,
+        "cost": 119,
+        "fees": 103,
+        "loss": 0,
+        "profit": 5,
+        "assetsBefore": 388,
+        "assetsAfter": 393,
+        "lit": false
+      },
+      {
+        "day": 4,
+        "card": "welcome",
+        "guests": 9,
+        "stock": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cash": 396,
+        "rep": 90,
+        "revenue": 228,
+        "cost": 118,
+        "fees": 107,
+        "loss": 0,
+        "profit": 3,
+        "assetsBefore": 393,
+        "assetsAfter": 396,
+        "lit": false
+      },
+      {
+        "day": 5,
+        "card": "speed",
+        "guests": 9,
+        "stock": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cash": 405,
+        "rep": 91,
+        "revenue": 255,
+        "cost": 133,
+        "fees": 113,
+        "loss": 0,
+        "profit": 9,
+        "assetsBefore": 396,
+        "assetsAfter": 405,
+        "lit": false
+      },
+      {
+        "day": 6,
+        "card": "detect",
+        "guests": 10,
+        "stock": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cash": 427,
+        "rep": 92,
+        "revenue": 286,
+        "cost": 147,
+        "fees": 117,
+        "loss": 0,
+        "profit": 22,
+        "assetsBefore": 405,
+        "assetsAfter": 427,
+        "lit": false
+      },
+      {
+        "day": 7,
+        "card": "artisan",
+        "guests": 11,
+        "stock": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cash": 468,
+        "rep": 94,
+        "revenue": 341,
+        "cost": 173,
+        "fees": 127,
+        "loss": 0,
+        "profit": 41,
+        "assetsBefore": 427,
+        "assetsAfter": 468,
+        "lit": false
+      }
+    ]
+  },
+  {
+    "title": "浮岛人气店",
+    "days": [
+      {
+        "day": 1,
+        "card": "detect",
+        "guests": 7,
+        "stock": [
+          1,
+          1,
+          1,
+          2
+        ],
+        "cash": 319,
+        "rep": 80,
+        "revenue": 156,
+        "cost": 72,
+        "fees": 97,
+        "loss": 17,
+        "profit": -30,
+        "assetsBefore": 378,
+        "assetsAfter": 348,
+        "lit": false
+      },
+      {
+        "day": 2,
+        "card": "welcome",
+        "guests": 8,
+        "stock": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cash": 401,
+        "rep": 89,
+        "revenue": 261,
+        "cost": 126,
+        "fees": 82,
+        "loss": 0,
+        "profit": 53,
+        "assetsBefore": 348,
+        "assetsAfter": 401,
+        "lit": true
+      },
+      {
+        "day": 3,
+        "card": "chain",
+        "guests": 8,
+        "stock": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cash": 437,
+        "rep": 89,
+        "revenue": 239,
+        "cost": 119,
+        "fees": 84,
+        "loss": 0,
+        "profit": 36,
+        "assetsBefore": 401,
+        "assetsAfter": 437,
+        "lit": false
+      },
+      {
+        "day": 4,
+        "card": "welcome",
+        "guests": 9,
+        "stock": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cash": 484,
+        "rep": 90,
+        "revenue": 251,
+        "cost": 118,
+        "fees": 86,
+        "loss": 0,
+        "profit": 47,
+        "assetsBefore": 437,
+        "assetsAfter": 484,
+        "lit": false
+      },
+      {
+        "day": 5,
+        "card": "speed",
+        "guests": 9,
+        "stock": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cash": 540,
+        "rep": 91,
+        "revenue": 278,
+        "cost": 133,
+        "fees": 89,
+        "loss": 0,
+        "profit": 56,
+        "assetsBefore": 484,
+        "assetsAfter": 540,
+        "lit": false
+      },
+      {
+        "day": 6,
+        "card": "detect",
+        "guests": 10,
+        "stock": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cash": 603,
+        "rep": 92,
+        "revenue": 301,
+        "cost": 147,
+        "fees": 91,
+        "loss": 0,
+        "profit": 63,
+        "assetsBefore": 540,
+        "assetsAfter": 603,
+        "lit": false
+      },
+      {
+        "day": 7,
+        "card": "artisan",
+        "guests": 11,
+        "stock": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cash": 694,
+        "rep": 94,
+        "revenue": 360,
+        "cost": 173,
+        "fees": 96,
+        "loss": 0,
+        "profit": 91,
+        "assetsBefore": 603,
+        "assetsAfter": 694,
+        "lit": false
+      }
+    ]
+  },
+  {
+    "title": "云海明星店",
+    "days": [
+      {
+        "day": 1,
+        "card": "detect",
+        "guests": 7,
+        "stock": [
+          1,
+          0,
+          1,
+          2
+        ],
+        "cash": 345,
+        "rep": 85,
+        "revenue": 188,
+        "cost": 86,
+        "fees": 98,
+        "loss": 13,
+        "profit": -9,
+        "assetsBefore": 378,
+        "assetsAfter": 369,
+        "lit": false
+      },
+      {
+        "day": 2,
+        "card": "welcome",
+        "guests": 8,
+        "stock": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cash": 421,
+        "rep": 94,
+        "revenue": 261,
+        "cost": 126,
+        "fees": 83,
+        "loss": 0,
+        "profit": 52,
+        "assetsBefore": 369,
+        "assetsAfter": 421,
+        "lit": true
+      },
+      {
+        "day": 3,
+        "card": "chain",
+        "guests": 8,
+        "stock": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cash": 474,
+        "rep": 99,
+        "revenue": 278,
+        "cost": 138,
+        "fees": 87,
+        "loss": 0,
+        "profit": 53,
+        "assetsBefore": 421,
+        "assetsAfter": 474,
+        "lit": false
+      },
+      {
+        "day": 4,
+        "card": "welcome",
+        "guests": 10,
+        "stock": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cash": 549,
+        "rep": 100,
+        "revenue": 321,
+        "cost": 154,
+        "fees": 92,
+        "loss": 0,
+        "profit": 75,
+        "assetsBefore": 474,
+        "assetsAfter": 549,
+        "lit": true
+      },
+      {
+        "day": 5,
+        "card": "speed",
+        "guests": 10,
+        "stock": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cash": 616,
+        "rep": 100,
+        "revenue": 307,
+        "cost": 148,
+        "fees": 92,
+        "loss": 0,
+        "profit": 67,
+        "assetsBefore": 549,
+        "assetsAfter": 616,
+        "lit": false
+      },
+      {
+        "day": 6,
+        "card": "detect",
+        "guests": 11,
+        "stock": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cash": 708,
+        "rep": 100,
+        "revenue": 369,
+        "cost": 180,
+        "fees": 97,
+        "loss": 0,
+        "profit": 92,
+        "assetsBefore": 616,
+        "assetsAfter": 708,
+        "lit": false
+      },
+      {
+        "day": 7,
+        "card": "artisan",
+        "guests": 12,
+        "stock": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cash": 830,
+        "rep": 100,
+        "revenue": 430,
+        "cost": 206,
+        "fees": 102,
+        "loss": 0,
+        "profit": 122,
+        "assetsBefore": 708,
+        "assetsAfter": 830,
+        "lit": false
+      }
+    ]
+  },
+  {
+    "title": "暂别浮岛",
+    "days": [
+      {
+        "day": 1,
+        "card": "wrap",
+        "guests": 7,
+        "stock": [
+          4,
+          4,
+          5,
+          4
+        ],
+        "cash": 195,
+        "rep": 49,
+        "revenue": 0,
+        "cost": 0,
+        "fees": 65,
+        "loss": 26,
+        "profit": -91,
+        "assetsBefore": 378,
+        "assetsAfter": 287,
+        "lit": false
+      },
+      {
+        "day": 2,
+        "card": "speed",
+        "guests": 6,
+        "stock": [
+          3,
+          3,
+          4,
+          3
+        ],
+        "cash": 130,
+        "rep": 18,
+        "revenue": 0,
+        "cost": 0,
+        "fees": 65,
+        "loss": 22,
+        "profit": -87,
+        "assetsBefore": 287,
+        "assetsAfter": 200,
+        "lit": false
+      },
+      {
+        "day": 3,
+        "card": "stock",
+        "guests": 6,
+        "stock": [
+          2,
+          2,
+          3,
+          2
+        ],
+        "cash": 65,
+        "rep": 0,
+        "revenue": 0,
+        "cost": 0,
+        "fees": 65,
+        "loss": 22,
+        "profit": -87,
+        "assetsBefore": 200,
+        "assetsAfter": 113,
+        "lit": false
+      },
+      {
+        "day": 4,
+        "card": "detect",
+        "guests": 7,
+        "stock": [
+          1,
+          1,
+          2,
+          1
+        ],
+        "cash": 0,
+        "rep": 0,
+        "revenue": 0,
+        "cost": 0,
+        "fees": 65,
+        "loss": 22,
+        "profit": -87,
+        "assetsBefore": 113,
+        "assetsAfter": 26,
+        "lit": false
+      },
+      {
+        "day": 5,
+        "card": "wrap",
+        "guests": 7,
+        "stock": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "cash": -65,
+        "rep": 0,
+        "revenue": 0,
+        "cost": 0,
+        "fees": 65,
+        "loss": 4,
+        "profit": -69,
+        "assetsBefore": 26,
+        "assetsAfter": -43,
+        "lit": false
+      }
+    ]
+  }
+]

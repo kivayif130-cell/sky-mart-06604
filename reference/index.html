@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#74c8f5">
+<meta name="robots" content="noindex,nofollow">
+<title>浮岛便利店 · 星灯节</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="world">
+ <div id="sky"></div><div id="light"></div>
+ <div id="poster"></div><canvas id="stage" aria-label="浮岛便利店，左右拖动旋转，双击回正"></canvas>
+ <div id="rain"></div>
+</div>
+<main id="hud">
+ <header id="top">
+  <button id="today" class="cream" data-act="forecast" aria-label="日期与今日客流"></button>
+  <div id="wallet">
+   <button class="cream counter" id="cash" data-act="book" aria-label="现金与账本"></button>
+   <button class="cream counter" id="rep" data-act="goal" aria-label="口碑与七日目标"></button>
+  </div>
+  <div id="tools">
+   <button class="cream circle" data-act="music" id="sound" aria-label="音效"></button>
+   <button class="cream circle" data-act="help" id="help" aria-label="玩法与设置"></button>
+  </div>
+ </header>
+ <div id="noticeboard">
+ <button id="bulletin" data-act="forecast" aria-label="查看今天的经营提示"></button>
+ <div class="homePals"><button id="quests" data-act="quests" class="cream"></button>
+ <button id="greet" data-act="greet" class="cream">岛友见面会</button></div>
+ </div>
+ <nav id="nav" aria-label="小店管理"></nav>
+ <div id="saying" role="status" hidden></div>
+ <div id="trade" aria-live="polite"></div>
+ <div id="tickets" aria-label="选择顾客"></div><div id="shift"></div>
+ <footer>
+   <div id="tray"></div>
+   <div id="stock" class="cream"></div><div id="controls"></div>
+ </footer>
+</main>
+<div id="meet" hidden></div>
+<div id="mask" hidden><section id="panel" role="dialog" aria-modal="true" aria-labelledby="heading"></section></div>
+<div id="toast" role="status"></div>
+<div id="boot"><div class="spinner"></div>正在布置小店…</div>
+<script src="vendor/playcanvas.min.js"></script>
+<script src="geometry.js"></script><script src="islanders.js"></script><script src="promenade.js"></script><script src="plush.js"></script><script src="plush-eyes.js"></script><script src="bunny.js"></script><script src="duck.js"></script><script src="kitten.js"></script><script src="winter.js"></script><script src="cocoa-scarf.js"></script><script src="cocoa-outfit.js"></script><script src="cocoa.js"></script><script src="island.js"></script>
+<script src="sky.js"></script><script src="icons.js"></script><script src="faces.js"></script><script src="economy.js"></script><script src="drink.js"></script><script src="bake.js"></script><script src="route.js"></script><script src="guest-lines.js"></script><script src="gift.js"></script><script src="main.js"></script>
+</body>
+</html>

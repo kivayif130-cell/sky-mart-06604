@@ -1,0 +1,238 @@
+TAP version 13
+# Subtest: idle service counter never auto-sells, including an already packed order
+ok 1 - idle service counter never auto-sells, including an already packed order
+  ---
+  duration_ms: 2531.3417
+  type: 'test'
+  ...
+# Subtest: wrong item and empty bags cannot sell, undo is reversible, excess budget stays with the customer
+ok 2 - wrong item and empty bags cannot sell, undo is reversible, excess budget stays with the customer
+  ---
+  duration_ms: 1.3061
+  type: 'test'
+  ...
+# Subtest: over-budget sale needs explicit discount and never charges above the budget
+ok 3 - over-budget sale needs explicit discount and never charges above the budget
+  ---
+  duration_ms: 0.3392
+  type: 'test'
+  ...
+# Subtest: skipping an impatient customer consumes exactly one wait, expiry happens below zero
+ok 4 - skipping an impatient customer consumes exactly one wait, expiry happens below zero
+  ---
+  duration_ms: 0.4248
+  type: 'test'
+  ...
+# Subtest: short inventory blocks packing, a rush purchase fixes it without losing the turn
+ok 5 - short inventory blocks packing, a rush purchase fixes it without losing the turn
+  ---
+  duration_ms: 2.6529
+  type: 'test'
+  ...
+# Subtest: mid-bag JSON reload keeps the selected customer and produces the same receipt
+ok 6 - mid-bag JSON reload keeps the selected customer and produces the same receipt
+  ---
+  duration_ms: 2.9291
+  type: 'test'
+  ...
+# Subtest: seven daily closings with manual service, balanced inventory and no duplicate receipts
+ok 7 - seven daily closings with manual service, balanced inventory and no duplicate receipts
+  ---
+  duration_ms: 5.5208
+  type: 'test'
+  ...
+# Subtest: turning all orders away bankrupts the shop and leaves the final ledger readable
+ok 8 - turning all orders away bankrupts the shop and leaves the final ledger readable
+  ---
+  duration_ms: 0.9068
+  type: 'test'
+  ...
+# Subtest: one gift a day protects an urgent customer and preserves the packed bag
+ok 9 - one gift a day protects an urgent customer and preserves the packed bag
+  ---
+  duration_ms: 0.806
+  type: 'test'
+  ...
+# Subtest: a stated substitution is limited to a single unit and charged for the actual item
+ok 10 - a stated substitution is limited to a single unit and charged for the actual item
+  ---
+  duration_ms: 0.5331
+  type: 'test'
+  ...
+# Subtest: the pledge must be on the daily menu, is locked at opening and survives reload
+ok 11 - the pledge must be on the daily menu, is locked at opening and survives reload
+  ---
+  duration_ms: 13.4459
+  type: 'test'
+  ...
+# Subtest: a final-sale riddle lights the lantern once, including across a JSON reload
+ok 12 - a final-sale riddle lights the lantern once, including across a JSON reload
+  ---
+  duration_ms: 2.303
+  type: 'test'
+  ...
+# Subtest: only two gift guests qualify, hints persist and packing alone never produces cash
+ok 13 - only two gift guests qualify, hints persist and packing alone never produces cash
+  ---
+  duration_ms: 1.1709
+  type: 'test'
+  ...
+# Subtest: a declined or expired gift order forfeits its bonus and progress
+ok 14 - a declined or expired gift order forfeits its bonus and progress
+  ---
+  duration_ms: 0.7838
+  type: 'test'
+  ...
+# Subtest: fruit tea helps the selected customer only and cannot be recharged by another friend
+ok 15 - fruit tea helps the selected customer only and cannot be recharged by another friend
+  ---
+  duration_ms: 0.9498
+  type: 'test'
+  ...
+# Subtest: oven coupon waives four rush charges on the next successful purchase only
+ok 16 - oven coupon waives four rush charges on the next successful purchase only
+  ---
+  duration_ms: 1.7012
+  type: 'test'
+  ...
+# Subtest: delivery protects one paid turn, preserving both patience and express eligibility
+ok 17 - delivery protects one paid turn, preserving both patience and express eligibility
+  ---
+  duration_ms: 1.1272
+  type: 'test'
+  ...
+# Subtest: a failed welcome or stock pledge stays broken, but free rush shipping is allowed
+ok 18 - a failed welcome or stock pledge stays broken, but free rush shipping is allowed
+  ---
+  duration_ms: 4.912
+  type: 'test'
+  ...
+# Subtest: low reputation cannot leave day four with fewer riddles than its target
+ok 19 - low reputation cannot leave day four with fewer riddles than its target
+  ---
+  duration_ms: 0.9827
+  type: 'test'
+  ...
+# Subtest: all seven pledges on menu side 1 can be earned with balanced books
+ok 20 - all seven pledges on menu side 1 can be earned with balanced books
+  ---
+  duration_ms: 8.7882
+  type: 'test'
+  ...
+# Subtest: all seven pledges on menu side 2 can be earned with balanced books
+ok 21 - all seven pledges on menu side 2 can be earned with balanced books
+  ---
+  duration_ms: 12.2963
+  type: 'test'
+  ...
+# Subtest: missed a required box or revealed the only riddle: update the goal immediately
+ok 22 - missed a required box or revealed the only riddle: update the goal immediately
+  ---
+  duration_ms: 0.4615
+  type: 'test'
+  ...
+# Subtest: artisan cannot win after the first hint even if the box is still open
+ok 23 - artisan cannot win after the first hint even if the box is still open
+  ---
+  duration_ms: 0.2919
+  type: 'test'
+  ...
+# Subtest: invalid missions cannot mutate the game, nor can callbacks after closing
+ok 24 - invalid missions cannot mutate the game, nor can callbacks after closing
+  ---
+  duration_ms: 13.7645
+  type: 'test'
+  ...
+# Subtest: one daily purse across all six friends, later successes pay only the difference
+ok 25 - one daily purse across all six friends, later successes pay only the difference
+  ---
+  duration_ms: 0.8816
+  type: 'test'
+  ...
+# Subtest: help before opening extends both first and future visits, including a return visit
+ok 26 - help before opening extends both first and future visits, including a return visit
+  ---
+  duration_ms: 0.8602
+  type: 'test'
+  ...
+# Subtest: first help saves a waiting customer, even at the daily cash cap, without stacking on replay
+ok 27 - first help saves a waiting customer, even at the daily cash cap, without stacking on replay
+  ---
+  duration_ms: 4.49
+  type: 'test'
+  ...
+# Subtest: help preserves express eligibility without restoring a missed express bonus
+ok 28 - help preserves express eligibility without restoring a missed express bonus
+  ---
+  duration_ms: 3.6629
+  type: 'test'
+  ...
+# Subtest: friend counts follow paid orders only, including discounts, not units or missions
+ok 29 - friend counts follow paid orders only, including discounts, not units or missions
+  ---
+  duration_ms: 1.9943
+  type: 'test'
+  ...
+# Subtest: seven days with missions, JSON saves and manual purchases keep cash and stock balanced
+ok 30 - seven days with missions, JSON saves and manual purchases keep cash and stock balanced
+  ---
+  duration_ms: 9.6576
+  type: 'test'
+  ...
+# Subtest: a gift box has connected treats and a complete legal solution, level 0
+ok 31 - a gift box has connected treats and a complete legal solution, level 0
+  ---
+  duration_ms: 70.3596
+  type: 'test'
+  ...
+# Subtest: a gift box has connected treats and a complete legal solution, level 1
+ok 32 - a gift box has connected treats and a complete legal solution, level 1
+  ---
+  duration_ms: 73.1763
+  type: 'test'
+  ...
+# Subtest: a gift box has connected treats and a complete legal solution, level 2
+ok 33 - a gift box has connected treats and a complete legal solution, level 2
+  ---
+  duration_ms: 66.3513
+  type: 'test'
+  ...
+# Subtest: every fourth guest is a fresh riddle with no substitutions, also on later days
+ok 34 - every fourth guest is a fresh riddle with no substitutions, also on later days
+  ---
+  duration_ms: 17.7152
+  type: 'test'
+  ...
+# Subtest: correct unrevealed guess gives exactly five extra coins on a full-price sale
+ok 35 - correct unrevealed guess gives exactly five extra coins on a full-price sale
+  ---
+  duration_ms: 0.7588
+  type: 'test'
+  ...
+# Subtest: a matched but over-budget guess gets no puzzle bonus or automatic reveal
+ok 36 - a matched but over-budget guess gets no puzzle bonus or automatic reveal
+  ---
+  duration_ms: 0.5245
+  type: 'test'
+  ...
+# Subtest: manual reveal keeps the packed order and persists after changing guests and reloading
+ok 37 - manual reveal keeps the packed order and persists after changing guests and reloading
+  ---
+  duration_ms: 0.517
+  type: 'test'
+  ...
+# Subtest: empty and short bags keep the secret, a full wrong bag reveals it, then repacking succeeds
+ok 38 - empty and short bags keep the secret, a full wrong bag reveals it, then repacking succeeds
+  ---
+  duration_ms: 3.4884
+  type: 'test'
+  ...
+1..38
+# tests 38
+# suites 0
+# pass 38
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2859.8813

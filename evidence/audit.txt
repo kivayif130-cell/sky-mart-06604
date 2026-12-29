@@ -1,0 +1,5 @@
+街角小店 | 339 -> 388 -> 393 -> 396 -> 405 -> 427 -> 468 | rep 94 | stars 1
+浮岛人气店 | 319 -> 401 -> 437 -> 484 -> 540 -> 603 -> 694 | rep 94 | stars 2
+云海明星店 | 345 -> 421 -> 474 -> 549 -> 616 -> 708 -> 830 | rep 100 | stars 3
+暂别浮岛 | 195 -> 130 -> 65 -> 0 -> -65 | rep 0 | stars 0
+26/26 browser closing records matched. Asset deltas, profit, combo tiers and endings verified.
